@@ -26,4 +26,8 @@ La base de données repose sur le formalisme Entité-Association et s'articule a
 •	Validation : Les joueurs soumettent des flags pour tenter de résoudre les épreuves. La première validation réussie par une équipe est horodatée (date_premiere_validation) pour le calcul du classement.
 
 
+<img width="965" height="680" alt="image" src="https://github.com/user-attachments/assets/5438fb24-5ff0-4ce7-8efb-9efa557301eb" />
+
+
+
 
