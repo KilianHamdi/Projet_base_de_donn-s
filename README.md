@@ -4,7 +4,7 @@ Ce projet consiste en la conception et la modélisation d'une base de données p
 Ce dépôt contient les livrables de la Partie 1 du projet, la modélisation conceptuelle selon la méthode Merise.
  Présentation du projet
 L'objectif de cette plateforme est de permettre à des organisateurs de créer et d'administrer des événements CTF composés de plusieurs épreuves techniques, et à des joueurs regroupés en équipes de relever ces défis en soumettant des flags.
-🗄️ Architecture des données (MCD)
+ Architecture des données (MCD)
 La base de données repose sur le formalisme Entité-Association et s'articule autour des entités suivantes :
 1. Gestion des utilisateurs
 •	PARTICIPANT : Entité mère regroupant les informations communes (id_participant, pseudo, email, hash_mot_de_passe, date_inscription, pays).
@@ -19,7 +19,7 @@ La base de données repose sur le formalisme Entité-Association et s'articule a
 •	INDICE : Permet d'aider les équipes moyennant un coût en points (id_indice, texte, cout_points).
 4. Suivi et résolution
 •	SOUMISSION : Enregistre chaque tentative de validation d'un flag par un joueur (id_soumission, date_heure, flag_propose, resultat).
-📜 Règles de gestion principales
+ Règles de gestion principales
 •	Équipes : Un joueur peut créer une équipe et doit appartenir à une seule équipe. Une équipe peut s'inscrire à plusieurs événements.
 •	Administration : Un organisateur peut créer plusieurs événements et plusieurs épreuves. Il dispose également du droit de disqualifier une équipe d'un événement (avec conservation du motif et de la date_disqualification).
 •	Épreuves et Indices : Chaque épreuve appartient à un seul événement et relève d'un unique domaine. Une épreuve peut proposer plusieurs indices que les équipes peuvent débloquer individuellement.
